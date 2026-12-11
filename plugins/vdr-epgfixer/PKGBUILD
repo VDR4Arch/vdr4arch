@@ -2,10 +2,10 @@
 
 # Maintainer: Christopher Reimer <mail+vdr4arch[at]c-reimer[dot]de>
 pkgname=vdr-epgfixer
-pkgver=0.3.1_21_g354f28b
-_gitver=354f28b0112ba27f08f6509243b410899f74b6ed
+pkgver=0.3.1_30_g9bbf438
+_gitver=9bbf438eb031ef377ca2b8e08376be9368a8df0f
 _vdrapi=13
-pkgrel=18
+pkgrel=1
 pkgdesc="VDR plugin for doing extra fixing of EPG data"
 url='https://github.com/vdr-projects/vdr-plugin-epgfixer'
 arch=('x86_64' 'i686' 'arm' 'armv6h' 'armv7h' 'aarch64')
@@ -19,7 +19,7 @@ backup=("etc/vdr/conf.avail/50-$_plugname.conf"
         'var/lib/vdr/plugins/epgfixer/charset.conf'
         'var/lib/vdr/plugins/epgfixer/epgclone.conf'
         'var/lib/vdr/plugins/epgfixer/regexp.conf')
-md5sums=('f887c8c66058b20f357879c7b57a9f94')
+sha256sums=('4a2a17ee05935bed172d4d0b9e1335dc187be48a534af2457d73684214fbfdfb')
 
 pkgver() {
   cd "${srcdir}/vdr-plugin-$_plugname"

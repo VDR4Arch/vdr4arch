@@ -1,7 +1,7 @@
 pkgbase = vdr-epgfixer
 	pkgdesc = VDR plugin for doing extra fixing of EPG data
-	pkgver = 0.3.1_21_g354f28b
-	pkgrel = 18
+	pkgver = 0.3.1_30_g9bbf438
+	pkgrel = 1
 	url = https://github.com/vdr-projects/vdr-plugin-epgfixer
 	arch = x86_64
 	arch = i686
@@ -19,7 +19,7 @@ pkgbase = vdr-epgfixer
 	backup = var/lib/vdr/plugins/epgfixer/charset.conf
 	backup = var/lib/vdr/plugins/epgfixer/epgclone.conf
 	backup = var/lib/vdr/plugins/epgfixer/regexp.conf
-	source = git+https://github.com/vdr-projects/vdr-plugin-epgfixer.git#commit=354f28b0112ba27f08f6509243b410899f74b6ed
-	md5sums = f887c8c66058b20f357879c7b57a9f94
+	source = git+https://github.com/vdr-projects/vdr-plugin-epgfixer.git#commit=9bbf438eb031ef377ca2b8e08376be9368a8df0f
+	sha256sums = 4a2a17ee05935bed172d4d0b9e1335dc187be48a534af2457d73684214fbfdfb
 
 pkgname = vdr-epgfixer
