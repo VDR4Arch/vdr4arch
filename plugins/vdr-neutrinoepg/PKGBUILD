@@ -2,10 +2,10 @@
 
 # Maintainer: Christopher Reimer <mail+vdr4arch[at]c-reimer[dot]de>
 pkgname=vdr-neutrinoepg
-pkgver=0.3.6.r7.gc3615ff
-_gitver=c3615ffcb0f5e5c2d380052fffd4a5d53293cde3
+pkgver=0.3.6.r9.g6455b06
+_gitver=6455b0676ae5a88b0f8a4ae44bbbde22c583140b
 _vdrapi=13
-pkgrel=17
+pkgrel=1
 pkgdesc="Neat EPG-Viewer for VDR"
 url='https://github.com/vdr-projects/vdr-plugin-neutrinoepg'
 arch=('x86_64' 'i686' 'arm' 'armv6h' 'armv7h' 'aarch64')
@@ -15,20 +15,20 @@ makedepends=('git')
 _plugname=${pkgname//vdr-/}
 source=("git+https://github.com/vdr-projects/vdr-plugin-${_plugname}.git#commit=${_gitver}")
 backup=("etc/vdr/conf.avail/50-$_plugname.conf")
-md5sums=('c82168e64d1ab65d50c22609dbe378d8')
+sha256sums=('82bdc75d3b30e6f00613300a48e667598fb867d79abab69207105c952311d1b3')
 
 pkgver() {
-  cd "${srcdir}/vdr-plugin-$_plugname"
-  _last_release=0.3.6
-  _last_release_commit=812eaeb5033c3cd349d043d4360c1867b161c263
+  cd "${srcdir}/vdr-plugin-${_plugname}"
+  local _last_release=0.3.6
+  local _last_release_commit=812eaeb5033c3cd349d043d4360c1867b161c263
 
-  _count=$((`git rev-list --count HEAD` - `git rev-list --count $_last_release_commit`))
-  if [ $_count -gt 0 ]; then
-    printf "%s.r%s.g%s" $_last_release \
-      $_count \
-      `git rev-parse --short=7 HEAD`
+  local _count
+  _count=$(git rev-list --count "${_last_release_commit}..HEAD")
+
+  if (( _count > 0 )); then
+    printf "%s.r%s.g%s" "$_last_release" "$_count" "$(git rev-parse --short=7 HEAD)"
   else
-    printf "%s" $_last_release
+    printf "%s" "$_last_release"
   fi
 }
 

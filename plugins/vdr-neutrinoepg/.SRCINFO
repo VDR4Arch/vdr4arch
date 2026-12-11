@@ -1,7 +1,7 @@
 pkgbase = vdr-neutrinoepg
 	pkgdesc = Neat EPG-Viewer for VDR
-	pkgver = 0.3.6.r7.gc3615ff
-	pkgrel = 17
+	pkgver = 0.3.6.r9.g6455b06
+	pkgrel = 1
 	url = https://github.com/vdr-projects/vdr-plugin-neutrinoepg
 	arch = x86_64
 	arch = i686
@@ -14,7 +14,7 @@ pkgbase = vdr-neutrinoepg
 	depends = gcc-libs
 	depends = vdr-api=13
 	backup = etc/vdr/conf.avail/50-neutrinoepg.conf
-	source = git+https://github.com/vdr-projects/vdr-plugin-neutrinoepg.git#commit=c3615ffcb0f5e5c2d380052fffd4a5d53293cde3
-	md5sums = c82168e64d1ab65d50c22609dbe378d8
+	source = git+https://github.com/vdr-projects/vdr-plugin-neutrinoepg.git#commit=6455b0676ae5a88b0f8a4ae44bbbde22c583140b
+	sha256sums = 82bdc75d3b30e6f00613300a48e667598fb867d79abab69207105c952311d1b3
 
 pkgname = vdr-neutrinoepg
