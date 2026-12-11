@@ -1,7 +1,7 @@
 pkgbase = vdr-dvbapi
 	pkgdesc = A bridge between VDR and OScam.
-	pkgver = 2.2.6
-	pkgrel = 11
+	pkgver = 2.2.8
+	pkgrel = 1
 	epoch = 1
 	url = https://github.com/manio/vdr-plugin-dvbapi
 	arch = x86_64
@@ -12,7 +12,7 @@ pkgbase = vdr-dvbapi
 	depends = openssl
 	depends = vdr-api=13
 	backup = etc/vdr/conf.avail/50-dvbapi.conf
-	source = vdr-plugin-dvbapi-2.2.6.tar.gz::https://github.com/manio/vdr-plugin-dvbapi/archive/refs/tags/v2.2.6.tar.gz
-	sha256sums = dba435f6d9172189de4059d796d9020109997d51370e49ec0398d40ef8e08f69
+	source = vdr-plugin-dvbapi-2.2.8.tar.gz::https://github.com/manio/vdr-plugin-dvbapi/archive/refs/tags/v2.2.8.tar.gz
+	sha256sums = 0d46ab6107c05f0d44bb815f34ac347cc10befc64e442ff239054b087abbf4fd
 
 pkgname = vdr-dvbapi
