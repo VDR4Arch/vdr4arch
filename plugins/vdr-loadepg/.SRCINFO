@@ -1,7 +1,7 @@
 pkgbase = vdr-loadepg
 	pkgdesc = Displays Canal+ group (Mediahighway) and Sky EPG Data
-	pkgver = 0.2.6
-	pkgrel = 16
+	pkgver = 0.2.7
+	pkgrel = 1
 	url = http://lukkinosat.altervista.org/
 	arch = x86_64
 	arch = i686
@@ -11,7 +11,7 @@ pkgbase = vdr-loadepg
 	arch = aarch64
 	license = GPL2
 	depends = gcc-libs
-	depends = vdr-api=2.4.1
+	depends = vdr-api=13
 	backup = var/lib/vdr/plugins/loadepg/loadepg.conf
 	backup = var/lib/vdr/plugins/loadepg/loadepg.equiv
 	backup = var/lib/vdr/plugins/loadepg/sky_it.dict
@@ -19,9 +19,9 @@ pkgbase = vdr-loadepg
 	backup = var/lib/vdr/plugins/loadepg/sky_uk.dict
 	backup = var/lib/vdr/plugins/loadepg/sky_uk.themes
 	backup = etc/vdr/conf.avail/50-loadepg.conf
-	source = http://lukkinosat.altervista.org/vdr-loadepg-0.2.6.tgz
+	source = http://lukkinosat.altervista.org/vdr-loadepg-0.2.7.tgz
 	source = 50-loadepg.conf
-	md5sums = 601c345941cd6d181ff6f5546fd02aee
-	md5sums = 957b12f37a9136153e934c318b2772ab
+	sha256sums = 71d5874647a0c5ff04b6bf1b9c92ff9be02ea1d2c61301a24b19a707c5e6a5c5
+	sha256sums = e31f4ffbe9de2c28504b598f96f5ea1b7c09a75aac1d8e99ebdd76f7108258a0
 
 pkgname = vdr-loadepg
