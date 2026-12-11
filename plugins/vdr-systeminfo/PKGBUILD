@@ -2,21 +2,21 @@
 
 # Maintainer: Christopher Reimer <mail+vdr4arch[at]c-reimer[dot]de>
 pkgname=vdr-systeminfo
-pkgver=0.1.5
+pkgver=0.2.1
 _vdrapi=13
-pkgrel=12
+pkgrel=1
 pkgdesc="displays system informations like CPU type and speed, disk and swap space etc."
 url='https://github.com/FireFlyVDR/vdr-plugin-systeminfo'
 arch=('x86_64' 'i686' 'arm' 'armv6h' 'armv7h' 'aarch64')
 license=('GPL2')
-depends=('iproute2' 'lm_sensors' 'hddtemp' "vdr-api=${_vdrapi}")
+depends=('iproute2' 'lm_sensors' "vdr-api=${_vdrapi}")
 _plugname=${pkgname//vdr-/}
 source=("vdr-plugin-${_plugname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
-        'systeminfo.sh')
-backup=("etc/vdr/conf.avail/50-$_plugname.conf"
-        "usr/lib/vdr/bin/$_plugname.sh")
-md5sums=('308e98d2ad2ccd624bebce79a430f123'
-         'ea31a11d19b78f30f389793ebc34c3cb')
+        'vdr-systeminfo.sh')
+backup=("etc/vdr/conf.avail/50-${_plugname}.conf"
+        "usr/lib/vdr/bin/${pkgname}.sh")
+sha256sums=('5f1c415a951058034e9862ab856fa75656d36351e5653531d697afd552b9b1ac'
+            'f2f85cbb96a4cc8e1d09c5e0ffcf8b0af6e5b4ca96808eb9204dee016e73be27')
 
 prepare() {
   cd "${srcdir}/vdr-plugin-${_plugname}-${pkgver}"
@@ -32,7 +32,7 @@ package() {
   cd "${srcdir}/vdr-plugin-${_plugname}-${pkgver}"
   make DESTDIR="${pkgdir}" install
 
-  install -Dm755 ${srcdir}/systeminfo.sh "$pkgdir/usr/lib/vdr/bin/systeminfo.sh"
+  install -Dm755 "${srcdir}/${pkgname}.sh" "${pkgdir}/usr/lib/vdr/bin/${pkgname}.sh"
 
-  install -Dm644 "50-$_plugname.conf" "$pkgdir/etc/vdr/conf.avail/50-$_plugname.conf"
+  install -Dm644 "50-${_plugname}.conf" "${pkgdir}/etc/vdr/conf.avail/50-${_plugname}.conf"
 }
