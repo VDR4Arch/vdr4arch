@@ -1,7 +1,7 @@
 pkgbase = vdr-systeminfo
 	pkgdesc = displays system informations like CPU type and speed, disk and swap space etc.
-	pkgver = 0.1.5
-	pkgrel = 12
+	pkgver = 0.2.1
+	pkgrel = 1
 	url = https://github.com/FireFlyVDR/vdr-plugin-systeminfo
 	arch = x86_64
 	arch = i686
@@ -12,13 +12,12 @@ pkgbase = vdr-systeminfo
 	license = GPL2
 	depends = iproute2
 	depends = lm_sensors
-	depends = hddtemp
 	depends = vdr-api=13
 	backup = etc/vdr/conf.avail/50-systeminfo.conf
-	backup = usr/lib/vdr/bin/systeminfo.sh
-	source = vdr-plugin-systeminfo-0.1.5.tar.gz::https://github.com/FireFlyVDR/vdr-plugin-systeminfo/archive/refs/tags/v0.1.5.tar.gz
-	source = systeminfo.sh
-	md5sums = 308e98d2ad2ccd624bebce79a430f123
-	md5sums = ea31a11d19b78f30f389793ebc34c3cb
+	backup = usr/lib/vdr/bin/vdr-systeminfo.sh
+	source = vdr-plugin-systeminfo-0.2.1.tar.gz::https://github.com/FireFlyVDR/vdr-plugin-systeminfo/archive/refs/tags/v0.2.1.tar.gz
+	source = vdr-systeminfo.sh
+	sha256sums = 5f1c415a951058034e9862ab856fa75656d36351e5653531d697afd552b9b1ac
+	sha256sums = f2f85cbb96a4cc8e1d09c5e0ffcf8b0af6e5b4ca96808eb9204dee016e73be27
 
 pkgname = vdr-systeminfo
