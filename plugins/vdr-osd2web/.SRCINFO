@@ -1,7 +1,7 @@
 pkgbase = vdr-osd2web
 	pkgdesc = osd2web is a VDR skin interface for web browsers, to show and navigate through the VDR osd
-	pkgver = 0.3.2
-	pkgrel = 11
+	pkgver = 0.3.16
+	pkgrel = 1
 	url = https://github.com/horchi/vdr-plugin-osd2web
 	arch = x86_64
 	arch = i686
@@ -17,9 +17,9 @@ pkgbase = vdr-osd2web
 	depends = vdr-api=13
 	options = !emptydirs
 	backup = etc/vdr/conf.avail/50-osd2web.conf
-	source = vdr-osd2web-0.3.2.tar.gz::https://github.com/horchi/vdr-plugin-osd2web/archive/0.3.2.tar.gz
+	source = vdr-osd2web-0.3.16.tar.gz::https://github.com/horchi/vdr-plugin-osd2web/archive/0.3.16.tar.gz
 	source = 50-osd2web.conf
-	sha256sums = c540ff5c24618f76a0d92bd08bdeeb3a8d1bda4f57728c6ef2e4d3cbf373ded5
+	sha256sums = 61fd74b232fb1ea8b2889941c0978cae9ad2e6caf3d7b16075c9e04d37f19395
 	sha256sums = 330126667df54bcb853346bf2dde52beecafc4fda1a684b68d4cc81908ba551c
 
 pkgname = vdr-osd2web
