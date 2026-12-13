@@ -1,6 +1,6 @@
 pkgbase = vdr-markad
 	pkgdesc = Plugin to mark advertisemets in recordings and optionally auto-cut
-	pkgver = 4.2.22
+	pkgver = 4.3.3
 	pkgrel = 1
 	epoch = 1
 	url = https://github.com/kfb77/vdr-plugin-markad
@@ -18,9 +18,9 @@ pkgbase = vdr-markad
 	depends = libavutil.so
 	depends = libswresample.so
 	backup = etc/vdr/conf.avail/50-markad.conf
-	source = vdr-markad-4.2.22.tar.gz::https://github.com/kfb77/vdr-plugin-markad/archive/V4.2.22.tar.gz
+	source = vdr-markad-4.3.3.tar.gz::https://github.com/kfb77/vdr-plugin-markad/archive/V4.3.3.tar.gz
 	source = vdr-markad-logos-1.tar.gz::https://github.com/vdr-projects/vdr-plugin-markad/archive/ea2e182ec798375f3830f8b794e7408576f139ad.tar.gz
-	sha256sums = 573bd9b5599ca72aef4a23a1b8d0c38efbe4f606d5c12d174dfbb54c35a44a21
+	sha256sums = f1af368f68542264f0a557b58973ba254641d6695fd7e087de8bfe694bea8462
 	sha256sums = b2e58edae4899272a58c89d193089adf900e5098d57bf1fb449d4f308b61e9a8
 
 pkgname = vdr-markad

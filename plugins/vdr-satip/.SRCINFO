@@ -1,7 +1,7 @@
 pkgbase = vdr-satip
 	pkgdesc = Integrates SAT>IP network devices seamlessly into VDR
-	pkgver = 2.5.1
-	pkgrel = 3
+	pkgver = 2.5.2
+	pkgrel = 1
 	url = https://github.com/FireFlyVDR/vdr-plugin-satip
 	arch = x86_64
 	arch = i686
@@ -15,9 +15,9 @@ pkgbase = vdr-satip
 	depends = vdr-api=13
 	options = !emptydirs
 	backup = etc/vdr/conf.avail/50-satip.conf
-	source = vdr-satip-2.5.1.tar.gz::https://github.com/FireFlyVDR/vdr-plugin-satip/archive/refs/tags/v2.5.1.tar.gz
+	source = vdr-satip-2.5.2.tar.gz::https://github.com/FireFlyVDR/vdr-plugin-satip/archive/refs/tags/v2.5.2.tar.gz
 	source = 50-satip.conf
-	sha256sums = c2cf9fba87ea5a04ab247c64bf352b86edd3a53f43d799eb08e7a7898f4d8d1b
+	sha256sums = ea142701a25989299fcc6a49e682a669a985e27e1247540a13ee11ac9e9c1b90
 	sha256sums = fce92c838c53ac84cb750942d2b016d2de2032f03b837ad68f773c36373305e1
 
 pkgname = vdr-satip

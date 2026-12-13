@@ -2,10 +2,10 @@
 
 # Maintainer: Christopher Reimer <mail+vdr4arch[at]c-reimer[dot]de>
 pkgname=vdr-dvbapi
-pkgver=2.2.6
+pkgver=2.2.8
 epoch=1
 _vdrapi=13
-pkgrel=11
+pkgrel=1
 pkgdesc="A bridge between VDR and OScam."
 url="https://github.com/manio/vdr-plugin-dvbapi"
 arch=('x86_64' 'i686')
@@ -14,7 +14,7 @@ depends=('gcc-libs' 'libdvbcsa' 'openssl' "vdr-api=${_vdrapi}")
 _plugname=${pkgname//vdr-/}
 source=("vdr-plugin-${_plugname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz")
 backup=("etc/vdr/conf.avail/50-$_plugname.conf")
-sha256sums=('dba435f6d9172189de4059d796d9020109997d51370e49ec0398d40ef8e08f69')
+sha256sums=('0d46ab6107c05f0d44bb815f34ac347cc10befc64e442ff239054b087abbf4fd')
 
 build() {
   cd "${srcdir}/vdr-plugin-${_plugname}-${pkgver}"
