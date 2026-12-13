@@ -1,7 +1,7 @@
 pkgbase = xlogin
 	pkgdesc = Login to X without a desktop manager.
-	pkgver = 20160928
-	pkgrel = 2
+	pkgver = 20160929
+	pkgrel = 1
 	url = https://github.com/joukewitteveen/xlogin
 	arch = any
 	license = GPL2
@@ -10,6 +10,6 @@ pkgbase = xlogin
 	depends = xorg-server
 	backup = etc/X11/xinit/xinitrc.d/25-xlogin.sh
 	source = git+https://github.com/joukewitteveen/xlogin.git#commit=6e566b5b399005c4f62e6c275f91a3625baa1bef
-	md5sums = SKIP
+	sha256sums = f95ff138d60bf5fbbd72e51f325ea35b5c863390718408ba56fbcfe330a80126
 
 pkgname = xlogin
