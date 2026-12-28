@@ -4,8 +4,8 @@
 # Contributor: Ole Ernst <olebowle[at]gmx[dot]com
 pkgbase=vdr-streamdev
 pkgname=(vdr-streamdev-{client,server})
-pkgver=0.6.5
-pkgrel=3
+pkgver=0.6.6
+pkgrel=1
 _vdrapi=13
 pkgdesc="Implementation of the VTP (Video Transfer Protocol)"
 url="https://github.com/vdr-projects/vdr-plugin-streamdev"
@@ -16,7 +16,7 @@ _plugname=${pkgbase//vdr-/}
 source=("$pkgbase-$pkgver.tar.gz::https://github.com/vdr-projects/vdr-plugin-streamdev/archive/refs/tags/$pkgver.tar.gz"
         "50-$_plugname-server.conf")
 
-sha256sums=('db2b05ec3971b509dc198581fb0031c0848d07b2a2ecaa7bb83ee147c5bcdaf9'
+sha256sums=('6e26a4c717e412c47d84bd68b27aff64ce66f2067bfb5ec3c827f47b19d6f772'
             'cec0056ca0f140f773f443396ea5f95632f077c4a653a4c5b753ec4937ca3e72')
 
 build() {
