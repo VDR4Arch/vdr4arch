@@ -10,6 +10,7 @@ pkgbase = w_scan
 	arch = armv7h
 	arch = aarch64
 	license = GPL2
+	depends = glibc
 	source = https://web.archive.org/web/20250810071916/https://www.gen2vdr.de/wirbel/w_scan_cpp/w_scan-20210218.tar.bz2
 	md5sums = e80cb986c1830e0ed9b8fe8f6c89809d
 

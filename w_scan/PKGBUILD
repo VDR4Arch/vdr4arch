@@ -8,7 +8,7 @@ pkgdesc="Small channel scan tool for vdr"
 url="https://www.gen2vdr.de/wirbel/w_scan/index2.html"
 arch=('x86_64' 'i686' 'arm' 'armv6h' 'armv7h' 'aarch64')
 license=('GPL2')
-#gcc-libs is somehow needed on arm architecture
+depends=('glibc')
 source=("https://web.archive.org/web/20250810071916/https://www.gen2vdr.de/wirbel/w_scan_cpp/$pkgname-$pkgver.tar.bz2")
 md5sums=('e80cb986c1830e0ed9b8fe8f6c89809d')
 
