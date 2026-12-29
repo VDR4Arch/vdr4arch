@@ -1,7 +1,7 @@
 pkgbase = vdr-extrecmenung
 	pkgdesc = provides additional functions to VDR's recordings menu
-	pkgver = 2.0.15
-	pkgrel = 3
+	pkgver = 2.0.16
+	pkgrel = 1
 	epoch = 1
 	url = https://gitlab.com/kamel5/extrecmenung
 	arch = x86_64
@@ -15,7 +15,7 @@ pkgbase = vdr-extrecmenung
 	depends = vdr-api=13
 	replaces = vdr-extrecmenu
 	backup = etc/vdr/conf.avail/50-extrecmenung.conf
-	source = https://gitlab.com/kamel5/extrecmenung/-/archive/v2.0.15/extrecmenung-v2.0.15.tar.bz2
-	sha256sums = 869da9f73cfce4814f9bc8eb782684d7a8ad52ae4ad85f3f4817bf73d6e2ca5f
+	source = https://gitlab.com/kamel5/extrecmenung/-/archive/v2.0.16/extrecmenung-v2.0.16.tar.bz2
+	sha256sums = 1a2881dffc45dbd933c7c15c7fb297d87885bffcb1efde1dbeab09cad14cd897
 
 pkgname = vdr-extrecmenung

@@ -1,7 +1,7 @@
 pkgbase = vdr-tvguideng
 	pkgdesc = highly customizable 2D EPG viewer plugin.
-	pkgver = 0.3.7
-	pkgrel = 7
+	pkgver = 0.4.0
+	pkgrel = 1
 	url = https://gitlab.com/kamel5/tvguideng
 	arch = x86_64
 	arch = i686
@@ -13,7 +13,7 @@ pkgbase = vdr-tvguideng
 	depends = vdr-api=13
 	depends = vdr-skindesigner
 	backup = etc/vdr/conf.avail/50-tvguideng.conf
-	source = vdr-tvguideng-0.3.7.tar.bz2::https://gitlab.com/kamel5/tvguideng/-/archive/0.3.7/tvguideng-0.3.7.tar.bz2
-	sha256sums = 6a0c89e086723aea9e85c352b4c7c81c3ff8650ff29d7d5312fc49eba52b055e
+	source = vdr-tvguideng-0.4.0.tar.bz2::https://gitlab.com/kamel5/tvguideng/-/archive/0.4.0/tvguideng-0.4.0.tar.bz2
+	sha256sums = 3fd0834cad1c6242aabc201139a23316a2d30ff99b0a0327ef9cd43ab2570034
 
 pkgname = vdr-tvguideng
