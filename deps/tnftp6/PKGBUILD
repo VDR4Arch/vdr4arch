@@ -21,6 +21,7 @@ build() {
   ./configure \
     --prefix=/usr \
     --with-socks=no \
+    --with-local-libedit=yes \
     --enable-ssl \
     --enable-ipv6
   make
